@@ -49,7 +49,7 @@
     "1st Place, BEST Entrepreneurship Experience (2026)"
   ],
   "knowsAbout": ["Telecommunications", "5G", "LoRa", "Software-defined radio", "C-ITS", "Vehicular networks", "Wi-Fi 7", "Computer networks", "Data engineering", "Google Cloud Platform", "Python"],
-  "knowsLanguage": ["Portuguese", "English"],
+  "knowsLanguage": ["Portuguese", "English", "Spanish"],
   "sameAs": [
     "https://linkedin.com/in/afonso-figueira-mendes",
     "https://github.com/afonsofm"
@@ -202,6 +202,7 @@ h2{font-weight:600;font-size:var(--fs-h2);letter-spacing:-.035em;line-height:1.0
 .skills-title{font-weight:600;font-size:var(--fs-xl);letter-spacing:-.025em;line-height:1.2;margin:4rem 0 1.25rem}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
 .skill{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.4rem 1.4rem}
+.skill:last-child{grid-column:1/-1}
 .skill-head{display:flex;align-items:center;gap:.75rem;margin-bottom:1rem}
 .skill-icon{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:var(--radius);background:var(--accent-soft);color:var(--accent)}
 .skill-icon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -314,6 +315,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap
 #lb-count{position:absolute;bottom:1.2rem;left:50%;transform:translateX(-50%);color:#a4a7ae}
 
 /* ============ RESPONSIVE ============ */
+@media(min-width:1081px){
+  .about-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2.5rem,4vw,4rem);align-items:start}
+  .about-skills .skills-title{margin:1rem 0 1.25rem}
+  .about-skills .skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+  .about-skills .skill{padding:.9rem 1rem 1rem}
+  .about-skills .skill-head{gap:.6rem;margin-bottom:.7rem}
+  .about-skills .skill-icon{flex-basis:30px;width:30px;height:30px}
+  .about-skills .skill-icon svg{width:16px;height:16px}
+}
 @media(max-width:1080px){
   .nav-inner{gap:1rem}
   .nav-links a{padding:.4rem .45rem;font-size:var(--fs-s)}
@@ -477,27 +487,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap
 
 <!-- ABOUT -->
 <section class="section" id="about">
-  <div class="wrap">
+  <div class="wrap about-grid">
+    <div class="about-main">
     <div class="sec-head"><h2><span data-l="en">About me</span><span data-l="pt">Sobre mim</span></h2></div>
     <div class="about">
       <div>
         <div data-l="en">
-          <p>I'm an engineering MSc student who <strong>turns real problems into products</strong>, from the early-stage AI startup I co-founded to data tools for business users.</p>
-          <p>I work closely with the people I build for, and <strong>bridge engineers and non-technical people</strong>.</p>
-          <p>Beyond engineering, I compete in <strong>padel, tennis, and running</strong> — having already completed a half marathon. That same discipline shapes how I approach every project.</p>
+          <p>I'm curious about <strong>how things work underneath</strong>, especially the parts nobody sees: mobile networks, radio signals, the systems that keep everything connected. That's what I enjoy about telecommunications. Lately I've been just as interested in artificial intelligence and in what it takes to turn an idea into something people use.</p>
+          <p>I like complex problems, and I tackle them <strong>with structure and patience</strong>: understand first, then break them into parts and see them through. I'm at my best in a team. I communicate openly, adapt quickly to new people, and enjoy explaining technical things in simple terms.</p>
+          <p>Away from the computer, you'll find me playing <strong>padel or tennis, or out running</strong>. I've already completed a half marathon, and I bring the same discipline to everything else I do.</p>
         </div>
         <div data-l="pt">
-          <p>Sou estudante de mestrado em engenharia e <strong>transformo problemas reais em produtos</strong>, desde a startup de IA em fase inicial que cofundei a ferramentas de dados para utilizadores de negócio.</p>
-          <p>Trabalho de perto com as pessoas para quem construo e <strong>faço a ponte entre engenheiros e pessoas sem perfil técnico</strong>.</p>
-          <p>Fora da engenharia, compito em <strong>padel, ténis e corrida</strong> — já completei uma meia maratona. É essa mesma disciplina que molda a forma como encaro cada projeto.</p>
+          <p>Tenho curiosidade em perceber <strong>como as coisas funcionam por dentro</strong>, sobretudo as partes que ninguém vê: as redes móveis, os sinais de rádio, os sistemas que mantêm tudo ligado. É disso que gosto nas telecomunicações. Ultimamente, interessam-me tanto quanto isso a inteligência artificial e o que é preciso para transformar uma ideia em algo que as pessoas usem.</p>
+          <p>Gosto de problemas complexos e encaro-os <strong>com método e paciência</strong>: primeiro perceber, depois dividir em partes e levar até ao fim. É em equipa que trabalho melhor. Comunico de forma aberta, adapto-me depressa a pessoas novas e gosto de explicar coisas técnicas de forma simples.</p>
+          <p>Longe do computador, é fácil encontrar-me a jogar <strong>padel ou ténis, ou a correr</strong>. Já completei uma meia maratona e levo essa mesma disciplina para tudo o resto.</p>
         </div>
       </div>
     </div>
+    </div>
+    <div class="about-skills">
     <h3 class="skills-title"><span data-l="en">Skills</span><span data-l="pt">Competências</span></h3>
     <div class="skills">
       <div class="skill">
         <div class="skill-head"><span class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg></span><h4><span data-l="en">AI</span><span data-l="pt">IA</span></h4></div>
-        <ul class="skill-list"><li>Claude Code</li><li><span data-l="en">Agentic development</span><span data-l="pt">Desenvolvimento com agentes</span></li><li><span data-l="en">Custom skills</span><span data-l="pt">Skills personalizadas</span></li><li><span data-l="en">MCP integrations</span><span data-l="pt">Integrações MCP</span></li><li><span data-l="en">LLM apps</span><span data-l="pt">Aplicações com LLM</span></li><li>Prompt engineering</li><li><span data-l="en">Document &amp; image data extraction</span><span data-l="pt">Extração de dados de documentos e imagens</span></li></ul>
+        <ul class="skill-list"><li>Claude Code</li><li><span data-l="en">Agentic development</span><span data-l="pt">Desenvolvimento com agentes</span></li><li><span data-l="en">Custom skills</span><span data-l="pt">Skills personalizadas</span></li><li><span data-l="en">MCP integrations</span><span data-l="pt">Integrações MCP</span></li><li><span data-l="en">LLM apps</span><span data-l="pt">Aplicações com LLM</span></li><li>Prompt engineering</li><li><span data-l="en">Document &amp; image data extraction</span><span data-l="pt">Extração de dados</span></li></ul>
       </div>
       <div class="skill">
         <div class="skill-head"><span class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><h4><span data-l="en">Product</span><span data-l="pt">Produto</span></h4></div>
@@ -521,12 +534,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap
       </div>
       <div class="skill">
         <div class="skill-head"><span class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><h4><span data-l="en">Languages</span><span data-l="pt">Línguas</span></h4></div>
-        <ul class="skill-list"><li><span data-l="en">Portuguese · native</span><span data-l="pt">Português · nativo</span></li><li><span data-l="en">English · C1</span><span data-l="pt">Inglês · C1</span></li></ul>
+        <ul class="skill-list"><li><span data-l="en">Portuguese · native</span><span data-l="pt">Português · nativo</span></li><li><span data-l="en">English · C1</span><span data-l="pt">Inglês · C1</span></li><li><span data-l="en">Spanish · B1</span><span data-l="pt">Espanhol · B1</span></li></ul>
       </div>
-      <div class="skill">
-        <div class="skill-head"><span class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2A5 5 0 0 1 21 19"/></svg></span><h4>Soft skills</h4></div>
-        <ul class="skill-list"><li><span data-l="en">Teamwork</span><span data-l="pt">Trabalho em equipa</span></li><li><span data-l="en">Leadership</span><span data-l="pt">Liderança</span></li><li><span data-l="en">Communication</span><span data-l="pt">Comunicação</span></li></ul>
-      </div>
+    </div>
     </div>
   </div>
 </section>
@@ -798,8 +808,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap
           <div class="role-date mono"><span class="d" data-from="2026-02"></span></div>
           <div>
             <h3 class="role-title"><span data-l="en">Community Volunteering</span><span data-l="pt">Voluntariado comunitário</span></h3>
-            <p class="desc" data-l="en">Week-long volunteering immersion in isolated communities across Portugal. Sharpened resilience, empathy, and teamwork.</p>
-            <p class="desc" data-l="pt">Uma semana de voluntariado em comunidades isoladas de Portugal. Reforçou a resiliência, a empatia e o trabalho em equipa.</p>
+            <p class="desc" data-l="en">A week-long Catholic university mission of faith and social action, serving a local community in care homes, schools and door to door.</p>
+            <p class="desc" data-l="pt">Uma semana de missão universitária católica, de fé e ação social, ao serviço de uma comunidade local em lares, escolas e porta a porta.</p>
           </div>
         </div>
       </article>
