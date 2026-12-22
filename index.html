@@ -386,6 +386,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap
   .covers{grid-template-columns:1fr}
   .covers img{aspect-ratio:16/10}
   .org-head{gap:.75rem;align-items:flex-start}
+  .org-head:not(:has(.org-meta)){align-items:center}
   .org-head .logo-box{flex-basis:46px;width:46px;height:46px}
   .tl>.org.plain::before{top:16px}
   .tl>.org.plain::after{top:20px}
@@ -393,6 +394,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:.5rem 1rem;flex-wrap
 @media(max-width:340px){
   .seg button{padding:.25rem .4rem}
   .icon-btn{width:34px;height:34px}
+}
+/* Phones in portrait: centred hero */
+@media(max-width:720px) and (orientation:portrait),(max-width:720px) and (min-height:501px){
+  .hero-grid{text-align:center}
+  .portrait{justify-self:center;width:168px}
+  .hero .lead{margin-inline:auto}
+  .hero .actions{justify-content:center}
+  .hero .socials{flex-basis:100%;justify-content:center;margin-left:0}
+  .hero .chirps{height:306px;-webkit-mask-image:none;mask-image:none}
 }
 /* Phones in landscape: keep hero compact and side by side */
 @media(max-height:500px) and (orientation:landscape){
